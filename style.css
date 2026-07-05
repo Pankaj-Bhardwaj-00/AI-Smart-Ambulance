@@ -1,0 +1,502 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fa;
+color:#222;
+}
+
+/* ===========================
+HEADER
+=========================== */
+
+header{
+
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#fff;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+position:fixed;
+top:0;
+left:0;
+z-index:1000;
+
+}
+
+.logo{
+
+font-size:28px;
+font-weight:700;
+color:#ff2d55;
+
+}
+
+.logo i{
+
+margin-right:8px;
+
+}
+
+nav a{
+
+text-decoration:none;
+margin:0 18px;
+font-size:17px;
+font-weight:500;
+color:#444;
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#ff2d55;
+
+}
+
+.btn{
+
+padding:12px 28px;
+border:none;
+background:#ff2d55;
+color:#fff;
+font-size:16px;
+border-radius:30px;
+cursor:pointer;
+transition:.3s;
+
+}
+
+.btn:hover{
+
+background:#d90429;
+transform:scale(1.05);
+
+}
+
+/* ===========================
+HERO
+=========================== */
+
+.hero{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:150px 8% 80px;
+gap:50px;
+
+}
+
+.left{
+
+flex:1;
+
+}
+
+.left h1{
+
+font-size:55px;
+font-weight:700;
+line-height:70px;
+
+}
+
+.left span{
+
+color:#ff2d55;
+
+}
+
+.left p{
+
+margin-top:25px;
+font-size:18px;
+line-height:32px;
+color:#666;
+
+}
+
+.buttons{
+
+margin-top:35px;
+
+}
+
+.book{
+
+padding:15px 35px;
+background:#ff2d55;
+color:white;
+border:none;
+border-radius:40px;
+cursor:pointer;
+font-size:17px;
+margin-right:20px;
+transition:.3s;
+
+}
+
+.book:hover{
+
+transform:translateY(-5px);
+
+}
+
+.call{
+
+padding:15px 35px;
+background:#fff;
+border:2px solid #ff2d55;
+color:#ff2d55;
+border-radius:40px;
+cursor:pointer;
+font-size:17px;
+
+}
+
+.call:hover{
+
+background:#ff2d55;
+color:white;
+
+}
+
+.right{
+
+flex:1;
+text-align:center;
+
+}
+
+.right img{
+
+width:100%;
+max-width:520px;
+animation:float 3s infinite ease-in-out;
+
+}
+
+/* ===========================
+SERVICES
+=========================== */
+
+.services{
+
+padding:90px 8%;
+
+}
+
+.services h2{
+
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+
+}
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+
+}
+
+.card{
+
+background:#fff;
+padding:35px;
+border-radius:18px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-12px);
+
+}
+
+.card i{
+
+font-size:45px;
+color:#ff2d55;
+margin-bottom:20px;
+
+}
+
+.card h3{
+
+margin-bottom:15px;
+
+}
+
+.card p{
+
+color:#666;
+line-height:28px;
+
+}
+
+/* ===========================
+FEATURES
+=========================== */
+
+.features{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:90px 8%;
+gap:60px;
+
+}
+
+.feature{
+
+flex:1;
+
+}
+
+.feature img{
+
+width:100%;
+max-width:450px;
+
+}
+
+.feature h2{
+
+font-size:42px;
+margin-bottom:30px;
+
+}
+
+.feature ul li{
+
+margin:18px 0;
+font-size:18px;
+
+}
+
+/* ===========================
+TRACKING
+=========================== */
+
+.tracking{
+
+padding:90px 8%;
+text-align:center;
+
+}
+
+.tracking h2{
+
+font-size:40px;
+margin-bottom:40px;
+
+}
+
+.map img{
+
+width:100%;
+max-width:900px;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,.1);
+
+}
+
+#trackBtn{
+
+margin-top:30px;
+padding:15px 35px;
+background:#ff2d55;
+color:white;
+border:none;
+border-radius:40px;
+cursor:pointer;
+font-size:18px;
+
+}
+
+/* ===========================
+STATS
+=========================== */
+
+.stats{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+padding:80px 8%;
+background:#ff2d55;
+color:white;
+text-align:center;
+
+}
+
+.stats h1{
+
+font-size:55px;
+
+}
+
+.stats p{
+
+margin-top:10px;
+font-size:20px;
+
+}
+
+/* ===========================
+CONTACT
+=========================== */
+
+.contact{
+
+padding:90px 8%;
+
+}
+
+.contact h2{
+
+text-align:center;
+font-size:42px;
+margin-bottom:40px;
+
+}
+
+form{
+
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
+
+}
+
+form input,
+form textarea{
+
+padding:18px;
+margin:12px 0;
+border-radius:10px;
+border:1px solid #ddd;
+font-size:16px;
+
+}
+
+textarea{
+
+height:180px;
+resize:none;
+
+}
+
+form button{
+
+padding:18px;
+background:#ff2d55;
+color:white;
+border:none;
+border-radius:10px;
+font-size:18px;
+cursor:pointer;
+
+}
+
+/* ===========================
+FOOTER
+=========================== */
+
+footer{
+
+background:#111;
+color:white;
+text-align:center;
+padding:30px;
+
+}
+
+footer h2{
+
+margin-bottom:10px;
+
+}
+
+/* ===========================
+ANIMATION
+=========================== */
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+.hero,
+.features{
+
+flex-direction:column;
+
+}
+
+nav{
+
+display:none;
+
+}
+
+.left h1{
+
+font-size:40px;
+line-height:55px;
+
+}
+
+.services h2,
+.contact h2,
+.tracking h2{
+
+font-size:32px;
+
+}
+
+}
+.book{
+    align-items: center;
+}
+
+
